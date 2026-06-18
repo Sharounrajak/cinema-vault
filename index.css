@@ -1,0 +1,69 @@
+/* Deep Netflix-style background */
+.bg-netflix-dark {
+  background-color: #141414;
+}
+
+body {
+  font-family: "Jost", sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Customizing Bootstrap variables for a darker theme */
+.form-control:focus {
+  border-color: #E50914;
+  box-shadow: 0 0 0 0.25rem rgba(229, 9, 20, 0.25);
+}
+
+.btn-danger {
+  background-color: #E50914;
+  border-color: #E50914;
+}
+
+.btn-danger:hover {
+  background-color: #b81d24;
+  border-color: #b81d24;
+}
+
+/* Cinematic Movie Card Styling */
+.movie-card {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+  background-color: #2f2f2f;
+  border: 1px solid #404040;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Poster scaling effect to mimic streaming platforms */
+.poster-wrapper {
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Hover Effects */
+.movie-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.8);
+  z-index: 10;
+  border-color: #666;
+}
+
+.movie-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Text utility for subtle spacing */
+.tracking-wide {
+  letter-spacing: 0.1em;
+}
+
+.tracking-wider {
+  letter-spacing: 0.15em;
+}
